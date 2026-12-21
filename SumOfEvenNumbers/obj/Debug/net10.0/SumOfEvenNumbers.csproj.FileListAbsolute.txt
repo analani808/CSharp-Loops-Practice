@@ -1,0 +1,16 @@
+C:\Users\user\Desktop\Back-End Development\SumOfEvenNumbers\bin\Debug\net10.0\SumOfEvenNumbers.exe
+C:\Users\user\Desktop\Back-End Development\SumOfEvenNumbers\bin\Debug\net10.0\SumOfEvenNumbers.deps.json
+C:\Users\user\Desktop\Back-End Development\SumOfEvenNumbers\bin\Debug\net10.0\SumOfEvenNumbers.runtimeconfig.json
+C:\Users\user\Desktop\Back-End Development\SumOfEvenNumbers\bin\Debug\net10.0\SumOfEvenNumbers.runtimeconfig.dev.json
+C:\Users\user\Desktop\Back-End Development\SumOfEvenNumbers\bin\Debug\net10.0\SumOfEvenNumbers.dll
+C:\Users\user\Desktop\Back-End Development\SumOfEvenNumbers\bin\Debug\net10.0\SumOfEvenNumbers.pdb
+C:\Users\user\Desktop\Back-End Development\SumOfEvenNumbers\obj\Debug\net10.0\SumOfEvenNumbers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Back-End Development\SumOfEvenNumbers\obj\Debug\net10.0\SumOfEvenNumbers.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Back-End Development\SumOfEvenNumbers\obj\Debug\net10.0\SumOfEvenNumbers.AssemblyInfo.cs
+C:\Users\user\Desktop\Back-End Development\SumOfEvenNumbers\obj\Debug\net10.0\SumOfEvenNumbers.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Back-End Development\SumOfEvenNumbers\obj\Debug\net10.0\SumOfEvenNumbers.dll
+C:\Users\user\Desktop\Back-End Development\SumOfEvenNumbers\obj\Debug\net10.0\refint\SumOfEvenNumbers.dll
+C:\Users\user\Desktop\Back-End Development\SumOfEvenNumbers\obj\Debug\net10.0\SumOfEvenNumbers.pdb
+C:\Users\user\Desktop\Back-End Development\SumOfEvenNumbers\obj\Debug\net10.0\SumOfEvenNumbers.genruntimeconfig.cache
+C:\Users\user\Desktop\Back-End Development\SumOfEvenNumbers\obj\Debug\net10.0\ref\SumOfEvenNumbers.dll
+C:\Users\user\Desktop\Back-End Development\SumOfEvenNumbers\obj\Debug\net10.0\SumOfEve.8500AFC9.Up2Date

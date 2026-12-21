@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../NumberGuessingGame/NumberGuessingGame.csproj" Id="2ba5ea7b-f1c8-4fb6-b960-32c614aabd76" />
+  <Project Path="../SumOfEvenNumbers/SumOfEvenNumbers.csproj" />
+  <Project Path="MultiplicationTable/MultiplicationTable.csproj" />
+</Solution>
